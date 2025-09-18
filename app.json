@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Women Safety App",
+    "slug": "womensafetyapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CALL_PHONE",
+        "SEND_SMS",
+        "CAMERA",
+        "AUDIO_RECORDING",
+        "LOCATION",
+        "MEDIA_LIBRARY"
+      ],
+      "package": "com.imbhakti.womensafetyapp"
+    },
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "plugins": [
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c38bcabf-0ff9-4a31-9af8-eac7aa15c083"
+      }
+    },
+    "owner": "imbhakti"
+  }
+}
